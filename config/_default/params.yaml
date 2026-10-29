@@ -13,7 +13,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   identity:
     # Site name - shown in navbar, footer, copyright, and browser title by default
-    name: "Jade E. Guisiano"
+    name: "Jade Eva Guisiano"
     # Legal entity for copyright notices (defaults to name if not set)
     organization: "Jade Eva Guisiano"
     # Schema.org type for structured data
@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: "AI systems for climate science, policy and greenhouse gas intelligence"
     # Site meta description for search engines and social sharing
-    description: "Jade Eva Guisiano develops AI systems for climate scenario assessment, public policy and dynamic greenhouse gas intelligence from Earth observation."
+    description: "Jade Eva Guisiano, PhD, is a postdoctoral researcher at Tsinghua University developing AI systems for climate scenario assessment, methane and greenhouse gas intelligence from Earth observation, and public policy."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "" # Twitter/X handle for Twitter Cards (without @)

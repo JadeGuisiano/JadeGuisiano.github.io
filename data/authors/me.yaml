@@ -16,8 +16,8 @@ affiliations:
   - name: Tsinghua University, Institute of Energy, Environment and Economy
     url: https://www.tsinghua.edu.cn/en/
   - name: Institute of Nuclear and New Energy Technology, Tsinghua University
-  - name: United Nations Environment Programme, Climate & Energy Branch
-    url: https://www.unep.org/
+  - name: Global Earth Intelligence Observatory (GEIO), Founder & Research Lead
+    url: https://globalearthintelligence.org/
   - name: Climate Change AI
     url: https://www.climatechange.ai/
 links:
@@ -30,6 +30,9 @@ links:
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=UmM76BsAAAAJ&hl=fr
     label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-9048-3602
+    label: ORCID
 interests:
   - AI for Climate Governance
   - Earth Observation and Remote Sensing

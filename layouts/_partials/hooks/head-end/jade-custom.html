@@ -194,6 +194,25 @@ article:has(.jade-page-head) > h1 { display: none !important; }
 .jade-page-connect a { color: var(--jade-ink) !important; font-size: 14px; font-weight: 700; border-bottom: 1px solid currentColor; }
 .jade-page-connect a:hover { color: var(--jade-accent) !important; }
 
+.jade-news { padding: 34px 0 38px; border-top: 1px solid var(--jade-line); background: var(--jade-panel); }
+.jade-news .jade-wrap { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 24px; }
+.jade-news .jade-mini { margin: 3px 0 0; }
+.jade-news-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; }
+.jade-news-list article { padding-left: 16px; border-left: 2px solid var(--jade-line); }
+.jade-news-list article:first-child { border-left-color: var(--jade-warm); }
+.jade-news-list span { color: var(--jade-accent); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+.jade-news-list p { margin: 6px 0 0; color: var(--jade-muted); font-size: 15px; line-height: 1.6; }
+.jade-news-list strong { color: var(--jade-ink); }
+.jade-bio a, .jade-news-list a, .jade-list-item p a { color: var(--jade-ink) !important; border-bottom: 1px solid var(--jade-accent); }
+.jade-bio a:hover, .jade-news-list a:hover, .jade-list-item p a:hover { color: var(--jade-accent) !important; }
+.jade-head-links { display: flex; flex-wrap: wrap; gap: 14px 30px; }
+.jade-publication p strong { color: var(--jade-ink); font-weight: 650; }
+.jade-pub-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 12px !important; }
+.jade-pub-links a { color: var(--jade-ink) !important; font-size: 13px; font-weight: 700; border-bottom: 1px solid currentColor; }
+.jade-pub-links a:hover { color: var(--jade-accent) !important; }
+.jade-status { padding: 3px 9px; border-radius: 3px; background: var(--jade-accent-soft); color: var(--jade-accent); font-size: 12px; font-style: normal; font-weight: 750; }
+.jade-publication-new { padding-left: 18px; border-left: 3px solid var(--jade-warm); }
+
 :focus-visible { outline: 3px solid #2aa198; outline-offset: 4px; }
 
 @media (max-width: 900px) {
@@ -206,6 +225,8 @@ article:has(.jade-page-head) > h1 { display: none !important; }
   .jade-subtitle { font-size: 24px; }
   .jade-split { grid-template-columns: 1fr; gap: 38px; }
   .jade-focus-grid { grid-template-columns: 1fr; gap: 34px; }
+  .jade-news .jade-wrap { grid-template-columns: 1fr; gap: 14px; }
+  .jade-news-list { grid-template-columns: 1fr; gap: 18px; }
   .jade-section { padding: 65px 0; }
   .jade-page-head { padding: 64px 0 58px; }
   .jade-page-head .jade-section-title { font-size: 46px !important; }
@@ -251,6 +272,15 @@ article:has(.jade-page-head) > h1 { display: none !important; }
     "image": "{{ site.BaseURL }}images/jade-guisiano.jpg",
     "jobTitle": "Postdoctoral Researcher",
     "description": "Postdoctoral researcher developing artificial intelligence systems for climate scenario assessment, public policy and greenhouse gas intelligence from Earth observation.",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "Tsinghua University",
+      "department": {
+        "@type": "Organization",
+        "name": "Institute of Energy, Environment and Economy"
+      },
+      "url": "https://www.tsinghua.edu.cn/en/"
+    },
     "affiliation": [
       {
         "@type": "CollegeOrUniversity",
@@ -259,8 +289,10 @@ article:has(.jade-page-head) > h1 { display: none !important; }
       },
       {
         "@type": "Organization",
-        "name": "United Nations Environment Programme",
-        "url": "https://www.unep.org/"
+        "@id": "https://globalearthintelligence.org/#organization",
+        "name": "Global Earth Intelligence Observatory (GEIO)",
+        "url": "https://globalearthintelligence.org/",
+        "founder": { "@id": "{{ site.BaseURL }}#jade-eva-guisiano" }
       },
       {
         "@type": "Organization",
@@ -268,11 +300,22 @@ article:has(.jade-page-head) > h1 { display: none !important; }
         "url": "https://www.climatechange.ai/"
       }
     ],
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Sorbonne University",
-      "url": "https://www.sorbonne-universite.fr/en"
-    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Sorbonne University",
+        "url": "https://www.sorbonne-universite.fr/en"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Université Lumière Lyon 2",
+        "url": "https://www.univ-lyon2.fr/"
+      }
+    ],
+    "award": [
+      "Shuimu Tsinghua Scholar",
+      "IRCAI Global Top 100 AI for SDGs (SDG-Meter)"
+    ],
     "knowsAbout": [
       "Artificial intelligence for climate governance",
       "Earth observation",

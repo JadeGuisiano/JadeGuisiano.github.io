@@ -1,5 +1,8 @@
 ---
 title: Research
+build:
+  render: never
+  list: never
 ---
 
 <section class="jade-section">

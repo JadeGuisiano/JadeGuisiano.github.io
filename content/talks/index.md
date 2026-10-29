@@ -1,5 +1,6 @@
 ---
 title: Talks
+summary: Invited talks and conference presentations by Jade Eva Guisiano on AI for climate scenario assessment, methane emissions governance, Earth observation and sustainable finance, including IIASA, United Nations ESCAP and the Royal Meteorological Society.
 ---
 
 <section class="jade-page-head">

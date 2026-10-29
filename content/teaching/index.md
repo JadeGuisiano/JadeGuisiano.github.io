@@ -1,5 +1,6 @@
 ---
 title: Teaching
+summary: Courses taught by Jade Eva Guisiano at ISEP in mathematics for AI, optimisation and information systems, and research mentoring with students from Harvard, Stanford and Tsinghua.
 ---
 
 <section class="jade-page-head">

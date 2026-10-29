@@ -1,5 +1,8 @@
 ---
 title: Jade Eva Guisiano
+summary: Jade Eva Guisiano, PhD, is a postdoctoral researcher at Tsinghua University developing AI systems for climate scenario assessment, methane and greenhouse gas intelligence from Earth observation, and public policy.
+seo:
+  title: Jade Eva Guisiano | AI for Climate Science and Policy
 type: landing
 sections:
   - block: markdown
@@ -19,9 +22,29 @@ sections:
             </div>
           </div>
           <figure class="jade-portrait-block">
-            <img class="jade-portrait" src="/images/jade-guisiano.jpg" alt="Portrait of Jade Eva Guisiano" />
+            <img class="jade-portrait" src="/images/jade-guisiano.jpg" alt="Portrait of Jade Eva Guisiano" width="270" height="270" />
             <figcaption>Postdoctoral Researcher<br/>Tsinghua University</figcaption>
           </figure>
+        </section>
+
+        <section class="jade-news">
+          <div class="jade-wrap">
+            <div class="jade-mini">Latest</div>
+            <div class="jade-news-list">
+              <article>
+                <span>Oct 2026</span>
+                <p><strong>Paper accepted at IEEE BigData 2026.</strong> <a href="/publications/#plume2case">From Plume Events to Government Cases</a>, Industry and Government Program.</p>
+              </article>
+              <article>
+                <span>Jun 2026</span>
+                <p><strong>Invited panelist, United Nations ESCAP.</strong> Digital solutions and data infrastructure for sustainable finance.</p>
+              </article>
+              <article>
+                <span>May 2026</span>
+                <p><strong>Invited speaker, IIASA.</strong> <a href="/talks/">Towards AI-Assisted Climate Scenario Assessment</a>, AI for Climate Science Seminar Series.</p>
+              </article>
+            </div>
+          </div>
         </section>
 
         <section class="jade-section jade-intro">
@@ -32,7 +55,8 @@ sections:
             </div>
             <div class="jade-bio">
               <p>I am a postdoctoral researcher at the Institute of Energy, Environment and Economy, within Tsinghua University's Institute of Nuclear and New Energy Technology, supported by the Shuimu Tsinghua Scholarship. I develop AI methods that connect satellite observations, mathematical modelling and policy analysis.</p>
-              <p>Previously, I worked as a consultant with the United Nations Environment Programme on methane and climate intelligence. I earned a PhD in Mathematics and Computer Science from Sorbonne University, with research conducted at the Centre for Applied Mathematics, École Polytechnique, and the Institut Supérieur d'Électronique de Paris (ISEP).</p>
+              <p>Previously, I worked as a consultant with the United Nations Environment Programme on methane and climate intelligence. I earned a PhD in Mathematics and Computer Science from Sorbonne University in 2024, with research conducted at the Centre for Applied Mathematics, École Polytechnique, and the Institut Supérieur d'Électronique de Paris (ISEP).</p>
+              <p>I am also the founder and research lead of the <a href="https://globalearthintelligence.org/">Global Earth Intelligence Observatory (GEIO)</a>, an independent research initiative on how Earth observation evidence can responsibly inform public decisions.</p>
             </div>
           </div>
         </section>
@@ -69,9 +93,11 @@ sections:
               <h2 class="jade-section-title">Academic depth, institutional perspective.</h2>
             </div>
             <div class="jade-list">
-              <div class="jade-list-item"><span>Current</span><div><strong>Tsinghua University</strong><p>Postdoctoral Researcher, Institute of Energy, Environment and Economy<br/>Institute of Nuclear and New Energy Technology</p></div></div>
-              <div class="jade-list-item"><span>Previous</span><div><strong>UN Environment Programme</strong><p>Consultant, Climate &amp; Energy Branch<br/>Consultant in Innovative Technology</p></div></div>
-              <div class="jade-list-item"><span>Doctorate</span><div><strong>Sorbonne University</strong><p>PhD in Mathematics and Computer Science<br/>Research laboratories: Centre for Applied Mathematics, École Polytechnique &amp; Institut Supérieur d'Électronique de Paris (ISEP)</p></div></div>
+              <div class="jade-list-item"><span>Since 2024</span><div><strong>Tsinghua University</strong><p>Postdoctoral Researcher, Institute of Energy, Environment and Economy<br/>Institute of Nuclear and New Energy Technology</p></div></div>
+              <div class="jade-list-item"><span>Since 2026</span><div><strong>Global Earth Intelligence Observatory (GEIO)</strong><p>Founder &amp; Research Lead, independent research initiative<br/><a href="https://globalearthintelligence.org/">globalearthintelligence.org <span aria-hidden="true">↗</span></a></p></div></div>
+              <div class="jade-list-item"><span>2020–2024</span><div><strong>UN Environment Programme</strong><p>Consultant, Climate &amp; Energy Branch<br/>Consultant in Innovative Technology</p></div></div>
+              <div class="jade-list-item"><span>2021–2024</span><div><strong>Sorbonne University</strong><p>PhD in Mathematics and Computer Science<br/>Research laboratories: Centre for Applied Mathematics, École Polytechnique &amp; Institut Supérieur d'Électronique de Paris (ISEP)</p></div></div>
+              <div class="jade-list-item"><span>Since 2022</span><div><strong>Climate Change AI</strong><p>Core Team Member (volunteer)<br/>Summer school organisation, workshop and grant programme reviewing</p></div></div>
             </div>
           </div>
         </section>
@@ -84,7 +110,7 @@ sections:
             </div>
             <div class="jade-recognition-list">
               <article>
-                <span>Current</span>
+                <span>Since 2024</span>
                 <div>
                   <h3>Shuimu Tsinghua Scholar</h3>
                   <p>Selected for Tsinghua University's competitive postdoctoral fellowship programme supporting outstanding early-career researchers.</p>
@@ -108,6 +134,7 @@ sections:
             <div class="jade-contact-links">
               <a href="mailto:jadeva_g75@mail.tsinghua.edu.cn">Email <span aria-hidden="true">↗</span></a>
               <a href="https://scholar.google.com/citations?user=UmM76BsAAAAJ&hl=fr">Google Scholar <span aria-hidden="true">↗</span></a>
+              <a href="https://orcid.org/0000-0002-9048-3602">ORCID <span aria-hidden="true">↗</span></a>
               <a href="https://www.linkedin.com/in/jade-eva-guisiano-ph-d-047054211/">LinkedIn <span aria-hidden="true">↗</span></a>
               <a href="/uploads/Jade_Guisiano_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
             </div>
