@@ -164,7 +164,7 @@ article:has(.jade-page-head) > h1 { display: none !important; }
 .jade-list-heading { margin: 0 0 25px !important; font-size: 15px !important; font-weight: 800 !important; text-transform: uppercase; letter-spacing: .08em !important; }
 .jade-space-top { margin-top: 72px !important; }
 .jade-publication { padding: 27px 0 29px; border-top: 1px solid var(--jade-line); }
-.jade-publication:last-child { border-bottom: 1px solid var(--jade-line); }
+.jade-publication:last-child, .jade-publication:has(+ .jade-list-heading) { border-bottom: 1px solid var(--jade-line); }
 .jade-publication > span, .jade-talk > span, .jade-talk-list span { color: var(--jade-accent); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
 .jade-publication h3 { max-width: 850px; margin: 9px 0 12px !important; font-family: Georgia, "Times New Roman", serif !important; font-size: 23px !important; font-weight: 400 !important; line-height: 1.36; }
 .jade-publication p { margin: 4px 0; color: var(--jade-muted); font-size: 14px; line-height: 1.55; }
@@ -184,6 +184,8 @@ article:has(.jade-page-head) > h1 { display: none !important; }
 .jade-talk-list article { padding: 25px 0; border-bottom: 1px solid var(--jade-line); }
 .jade-talk-list h3 { max-width: 780px; margin: 8px 0 0 !important; font-family: Georgia, "Times New Roman", serif !important; font-size: 22px !important; font-weight: 400 !important; line-height: 1.4; }
 .jade-talk-list p { margin: 8px 0 0; color: var(--jade-muted); font-size: 14px; }
+.jade-talk-list h3 a { border-bottom: 1px solid var(--jade-line); }
+.jade-talk-list h3 a:hover { color: var(--jade-accent) !important; border-color: var(--jade-accent); }
 .jade-talk-list-current article { padding-left: 18px; border-left: 3px solid var(--jade-warm); }
 .jade-contact-page { min-height: calc(100vh - 70px); display: flex; align-items: center; background: var(--jade-panel); }
 .jade-contact-page .jade-contact-links { color: var(--jade-ink); }
@@ -212,6 +214,8 @@ article:has(.jade-page-head) > h1 { display: none !important; }
 .jade-pub-links a:hover { color: var(--jade-accent) !important; }
 .jade-status { padding: 3px 9px; border-radius: 3px; background: var(--jade-accent-soft); color: var(--jade-accent); font-size: 12px; font-style: normal; font-weight: 750; }
 .jade-publication-new { padding-left: 18px; border-left: 3px solid var(--jade-warm); }
+
+.jade-nowrap { white-space: nowrap; }
 
 :focus-visible { outline: 3px solid #2aa198; outline-offset: 4px; }
 
@@ -318,10 +322,11 @@ article:has(.jade-page-head) > h1 { display: none !important; }
     ],
     "knowsAbout": [
       "Artificial intelligence for climate governance",
+      "Methane emissions attribution and verification",
+      "Methane regulation and MRV",
+      "Climate scenario assessment",
       "Earth observation",
       "Remote sensing",
-      "Methane emissions intelligence",
-      "Climate scenario assessment",
       "Computer vision for environmental monitoring"
     ],
     "sameAs": [

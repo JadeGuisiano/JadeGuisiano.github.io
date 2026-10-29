@@ -17,9 +17,9 @@ Pages and the domain registrar. The source code itself is fully included here.
 ## Main files to edit
 
 - Homepage and biography: `content/_index.md`
-- Research: `content/research/index.md`
+- Research: `content/research/index.md` (not published; kept as an archive)
 - Publications: `content/publications/_index.md`
-- Projects: `content/projects/_index.md`
+- Projects: `content/projects/_index.md` (not published)
 - Talks: `content/talks/index.md`
 - Teaching: `content/teaching/index.md`
 - Contact: `content/contact/index.md`

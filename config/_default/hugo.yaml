@@ -51,6 +51,8 @@ imaging:
   anchor: smart
   hint: picture
 timeout: 600000
+# No blog, tags or publication types are used: skip their empty listing pages.
+disableKinds: [taxonomy, term]
 taxonomies:
   author: authors
   tag: tags

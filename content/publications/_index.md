@@ -1,6 +1,6 @@
 ---
 title: Publications
-summary: Peer-reviewed publications by Jade Eva Guisiano on methane data integration, geospatial AI, Earth observation, climate applications and AI for sustainable development, including IEEE BigData 2026 and IGARSS 2024.
+summary: Publications by Jade Eva Guisiano on methane data integration, geospatial AI, Earth observation, climate applications and AI for sustainable development, including IEEE BigData 2026, IGARSS 2024 and a NeurIPS 2023 workshop paper.
 ---
 
 <section class="jade-page-head">
@@ -70,6 +70,14 @@ summary: Peer-reviewed publications by Jade Eva Guisiano on methane data integra
       <p><strong>Jade Guisiano</strong>, Raja Chiky, Julien Orensanz, Shohreh Ahvar</p>
       <p class="jade-venue">International Conference on Computer and Technology Applications (ICCTA 2020) · Antalya, Turkey</p>
       <p class="jade-pub-links"><a href="https://doi.org/10.1145/3397125.3397130">DOI <span aria-hidden="true">↗</span></a></p>
+    </article>
+    <h2 class="jade-list-heading jade-space-top">Workshop paper</h2>
+    <article class="jade-publication">
+      <span>2023 · Methane mitigation</span>
+      <h3>Artificial Intelligence for Methane Mitigation: Through an Automated Determination of Oil and Gas Methane Emissions Profiles</h3>
+      <p><strong>Jade Eva Guisiano</strong>, Éric Moulines, Thomas Lauvaux, Jérémie Sublime</p>
+      <p class="jade-venue">NeurIPS 2023 Workshop on Tackling Climate Change with Machine Learning · New Orleans, USA</p>
+      <p class="jade-pub-links"><a href="https://www.climatechange.ai/papers/neurips2023/7">Paper <span aria-hidden="true">↗</span></a></p>
     </article>
     <h2 class="jade-list-heading jade-space-top">Doctoral thesis</h2>
     <article class="jade-publication">

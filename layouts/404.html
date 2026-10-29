@@ -1,0 +1,19 @@
+{{- define "main" -}}
+{{/* Exclude 404 page from search indexing */}}
+<div data-pagefind-ignore class="prose">
+  <section class="jade-page-head jade-contact-page">
+    <div class="jade-wrap jade-page-head-inner">
+      <div class="jade-mini">Page not found</div>
+      <h1 class="jade-section-title">This page does not exist or has moved.</h1>
+      <p class="jade-section-lead">The address may be outdated. The main sections of the site are listed below.</p>
+      <div class="jade-contact-links">
+        <a href="{{ "/" | relURL }}">About</a>
+        <a href="{{ "/publications/" | relURL }}">Publications</a>
+        <a href="{{ "/talks/" | relURL }}">Talks</a>
+        <a href="{{ "/teaching/" | relURL }}">Teaching</a>
+        <a href="{{ "/contact/" | relURL }}">Contact</a>
+      </div>
+    </div>
+  </section>
+</div>
+{{- end -}}
