@@ -99,7 +99,7 @@ sections:
               <div class="jade-list-item"><span>2020–2024</span><div><strong>United Nations Environment Programme</strong><p>Consultant, Climate &amp; Energy Branch <span class="jade-nowrap">(2022–2024)</span><br/>Consultant in Innovative Technology <span class="jade-nowrap">(2020–2021)</span></p></div></div>
               <div class="jade-list-item"><span>2021–2024</span><div><strong>Sorbonne University</strong><p>PhD in Mathematics and Computer Science, in collaboration with UNEP<br/>Research laboratories: Centre for Applied Mathematics, École Polytechnique &amp; Institut Supérieur d’Électronique de Paris (ISEP)</p></div></div>
               <div class="jade-list-item"><span>2019–2024</span><div><strong>Institut Supérieur d’Électronique de Paris (ISEP)</strong><p>Lecturer, engineering programme<br/>Research Engineer, data science, signal and image processing <span class="jade-nowrap">(2019–2020)</span></p></div></div>
-              <div class="jade-list-item"><span>Since 2022</span><div><strong>Climate Change AI</strong><p>Core Team Member (volunteer)<br/>Summer school organisation, workshop and grant programme reviewing</p></div></div>
+              <div class="jade-list-item"><span>2022–2024</span><div><strong>Climate Change AI</strong><p>Core Team Member (volunteer)<br/>Summer school organisation, workshop and grant programme reviewing</p></div></div>
             </div>
           </div>
         </section>
