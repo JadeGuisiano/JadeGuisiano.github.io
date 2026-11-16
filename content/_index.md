@@ -32,12 +32,12 @@ sections:
             <div class="jade-mini">Latest</div>
             <div class="jade-news-list">
               <article>
-                <span>Oct 2026</span>
-                <p><strong>Paper accepted at IEEE BigData 2026.</strong> <a href="/publications/#plume2case">From Plume Events to Government Cases</a>, Industry and Government Program.</p>
+                <span>Dec 2026</span>
+                <p><strong>Poster at the AGU26 Annual Meeting.</strong> <a href="/talks/#agu26">Beyond Scarce Labels: Foundation Models for Mapping Oil, Gas, and Power Infrastructure</a>, with Ziheng Zhu and Da Zhang.</p>
               </article>
               <article>
-                <span>Jun 2026</span>
-                <p><strong>Invited panellist, United Nations ESCAP.</strong> Digital solutions and data infrastructure for sustainable finance.</p>
+                <span>Oct 2026</span>
+                <p><strong>Paper accepted at IEEE BigData 2026.</strong> <a href="/publications/#plume2case">From Plume Events to Government Cases</a>, Industry and Government Program.</p>
               </article>
               <article>
                 <span>May 2026</span>

@@ -1,6 +1,6 @@
 ---
 title: Talks
-summary: Invited talks and conference presentations by Jade Eva Guisiano on AI for climate scenario assessment, methane emissions governance, Earth observation and sustainable finance, including IIASA, United Nations ESCAP and the Royal Meteorological Society.
+summary: Invited talks and conference presentations by Jade Eva Guisiano on AI for climate scenario assessment, methane emissions governance, Earth observation and sustainable finance, including IIASA, United Nations ESCAP, the Royal Meteorological Society and the AGU Annual Meeting.
 ---
 
 <section class="jade-page-head">
@@ -66,6 +66,11 @@ summary: Invited talks and conference presentations by Jade Eva Guisiano on AI f
     </div>
     <h2 class="jade-list-heading jade-space-top">Conference presentations</h2>
     <div class="jade-talk-list">
+      <article id="agu26">
+        <span>AGU26 Annual Meeting · 8 December 2026</span>
+        <h3><a href="https://doi.org/10.22541/essoar.15012143/v1">Beyond Scarce Labels: Foundation Models for Mapping Oil, Gas, and Power Infrastructure</a></h3>
+        <p>Poster, session IN23D, with Ziheng Zhu and Da Zhang · San Francisco, USA, and online</p>
+      </article>
       <article>
         <span>European Geosciences Union General Assembly · 2024</span>
         <h3><a href="https://doi.org/10.5194/egusphere-egu24-19625">Artificial Intelligence for Dynamic and Intelligent Methane Inventory</a></h3>
