@@ -1,6 +1,6 @@
 ---
 title: Jade Eva Guisiano
-summary: Jade Eva Guisiano, PhD, is a postdoctoral researcher at Tsinghua University developing AI systems for methane evidence and governance, climate scenario assessment and Earth observation.
+summary: Jade Eva Guisiano, PhD, is a postdoctoral researcher at Tsinghua University and an IPCC AR7 Working Group I Chapter Scientist, developing AI systems for methane evidence and governance, climate scenario assessment and Earth observation.
 seo:
   title: Jade Eva Guisiano | AI for Climate Science and Policy
 type: landing
@@ -23,7 +23,7 @@ sections:
           </div>
           <figure class="jade-portrait-block">
             <img class="jade-portrait" src="/images/jade-guisiano.jpg" alt="Portrait of Jade Eva Guisiano" width="270" height="270" />
-            <figcaption>Postdoctoral Researcher<br/>Tsinghua University</figcaption>
+            <figcaption>Postdoctoral Researcher<br/>Tsinghua University<br/>Chapter Scientist, IPCC AR7 Working Group I</figcaption>
           </figure>
         </section>
 
@@ -55,6 +55,7 @@ sections:
             </div>
             <div class="jade-bio">
               <p>I am a postdoctoral researcher at the Institute of Energy, Environment and Economy, within Tsinghua University’s Institute of Nuclear and New Energy Technology, as a Shuimu Tsinghua Scholar. My research concerns decision support for methane mitigation in the fossil fuel industry, connecting satellite observations, mathematical modelling and policy analysis.</p>
+              <p>I serve as a Chapter Scientist for the Working Group I contribution to the Seventh Assessment Report (AR7) of the Intergovernmental Panel on Climate Change (IPCC), in Chapter 5, <em>Scenarios and projected future global temperatures</em>.</p>
               <p>From 2020 to 2024, I worked as a consultant with the United Nations Environment Programme, first on SDG-Meter, an AI tool that relates policy texts to the Sustainable Development Goals, and then with its Climate and Energy Branch on methane and climate intelligence.</p>
               <p>I earned a PhD in Mathematics and Computer Science from Sorbonne University in 2024, with research conducted at the Centre for Applied Mathematics of École Polytechnique and at the Institut Supérieur d’Électronique de Paris (ISEP), in collaboration with UNEP. My doctoral research developed deep-learning methods that attribute satellite detections of methane plumes to oil and gas infrastructure.</p>
               <p>I am also the founder and research lead of the <a href="https://globalearthintelligence.org/">Global Earth Intelligence Observatory (GEIO)</a>, an independent research initiative on how Earth observation evidence can responsibly inform public decisions.</p>
@@ -95,6 +96,7 @@ sections:
             </div>
             <div class="jade-list">
               <div class="jade-list-item"><span>Since 2024</span><div><strong>Tsinghua University</strong><p>Postdoctoral Researcher, Institute of Energy, Environment and Economy<br/>Institute of Nuclear and New Energy Technology</p></div></div>
+              <div class="jade-list-item"><span>Since 2026</span><div><strong>Intergovernmental Panel on Climate Change (IPCC)</strong><p>Chapter Scientist, Seventh Assessment Report (AR7), Working Group I: The Physical Science Basis<br/>Chapter 5: Scenarios and projected future global temperatures</p></div></div>
               <div class="jade-list-item"><span>Since 2026</span><div><strong>Global Earth Intelligence Observatory (GEIO)</strong><p>Founder &amp; Research Lead, independent research initiative<br/><a href="https://globalearthintelligence.org/">globalearthintelligence.org <span aria-hidden="true">↗</span></a></p></div></div>
               <div class="jade-list-item"><span>2020–2024</span><div><strong>United Nations Environment Programme</strong><p>Consultant, Climate &amp; Energy Branch <span class="jade-nowrap">(2022–2024)</span><br/>Consultant in Innovative Technology <span class="jade-nowrap">(2020–2021)</span></p></div></div>
               <div class="jade-list-item"><span>2021–2024</span><div><strong>Sorbonne University</strong><p>PhD in Mathematics and Computer Science, in collaboration with UNEP<br/>Research laboratories: Centre for Applied Mathematics, École Polytechnique &amp; Institut Supérieur d’Électronique de Paris (ISEP)</p></div></div>

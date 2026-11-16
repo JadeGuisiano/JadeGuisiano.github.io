@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: "AI systems for climate science, policy and greenhouse gas intelligence"
     # Site meta description for search engines and social sharing
-    description: "Jade Eva Guisiano, PhD, is a postdoctoral researcher at Tsinghua University developing AI systems for climate scenario assessment, methane and greenhouse gas intelligence from Earth observation, and public policy."
+    description: "Jade Eva Guisiano, PhD, is a postdoctoral researcher at Tsinghua University and an IPCC AR7 Working Group I Chapter Scientist, developing AI systems for climate scenario assessment, methane and greenhouse gas intelligence from Earth observation, and public policy."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "" # Twitter/X handle for Twitter Cards (without @)
