@@ -269,12 +269,26 @@ article:has(.jade-page-head) > h1 { display: none !important; }
     "@type": "Person",
     "@id": "{{ site.BaseURL }}#jade-eva-guisiano",
     "name": "Jade Eva Guisiano",
+    "alternateName": ["Jade Guisiano", "Jade E. Guisiano"],
     "givenName": "Jade Eva",
     "familyName": "Guisiano",
     "honorificSuffix": "PhD",
     "url": "{{ site.BaseURL }}",
-    "image": "{{ site.BaseURL }}images/jade-guisiano.jpg",
-    "jobTitle": "Postdoctoral Researcher",
+    "mainEntityOfPage": { "@id": "{{ site.BaseURL }}#profile-page" },
+    "image": {
+      "@type": "ImageObject",
+      "url": "{{ site.BaseURL }}images/jade-guisiano.jpg",
+      "width": 512,
+      "height": 512,
+      "caption": "Jade Eva Guisiano"
+    },
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ORCID",
+      "value": "0000-0002-9048-3602",
+      "url": "https://orcid.org/0000-0002-9048-3602"
+    },
+    "jobTitle": ["Postdoctoral Researcher", "Chapter Scientist, IPCC AR7 Working Group I, Chapter 5"],
     "description": "Postdoctoral researcher at Tsinghua University and IPCC AR7 Working Group I Chapter Scientist, developing artificial intelligence systems for climate scenario assessment, public policy and greenhouse gas intelligence from Earth observation.",
     "worksFor": {
       "@type": "CollegeOrUniversity",
@@ -328,9 +342,113 @@ article:has(.jade-page-head) > h1 { display: none !important; }
       "https://www.linkedin.com/in/jade-eva-guisiano-ph-d-047054211/",
       "https://github.com/JadeGuisiano",
       "https://orcid.org/0000-0002-9048-3602",
-      "https://scholar.google.com/citations?user=UmM76BsAAAAJ"
+      "https://scholar.google.com/citations?user=UmM76BsAAAAJ",
+      "https://www.researchgate.net/profile/Jade-Guisiano"
     ]
   }
+}
+</script>
+{{- end }}
+
+{{- /* Identity links shared by every page, so search engines can tie the profiles together. */}}
+<link rel="me" href="https://orcid.org/0000-0002-9048-3602" />
+<link rel="me" href="https://scholar.google.com/citations?user=UmM76BsAAAAJ" />
+<link rel="me" href="https://www.linkedin.com/in/jade-eva-guisiano-ph-d-047054211/" />
+<link rel="me" href="https://github.com/JadeGuisiano" />
+<link rel="me" href="https://www.researchgate.net/profile/Jade-Guisiano" />
+
+{{- if eq .RelPermalink "/publications/" }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Object Detection Models Sensitivity & Robustness to Satellite-Based Adversarial Attacks",
+      "datePublished": "2024",
+      "isPartOf": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS 2024)",
+      "sameAs": "https://doi.org/10.1109/IGARSS53475.2024.10640623",
+      "author": [
+        { "@id": "{{ site.BaseURL }}#jade-eva-guisiano", "name": "Jade Eva Guisiano" },
+        { "@type": "Person", "name": "Domenico Barretta" },
+        { "@type": "Person", "name": "Éric Moulines" },
+        { "@type": "Person", "name": "Thomas Lauvaux" },
+        { "@type": "Person", "name": "Jérémie Sublime" }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Oil and Gas Automatic Infrastructure Mapping: Leveraging High-Resolution Satellite Imagery through Fine-Tuning of Object Detection Models",
+      "datePublished": "2023",
+      "isPartOf": "International Conference on Neural Information Processing (ICONIP 2023)",
+      "sameAs": "https://doi.org/10.1007/978-981-99-8148-9_35",
+      "author": [
+        { "@id": "{{ site.BaseURL }}#jade-eva-guisiano", "name": "Jade Eva Guisiano" },
+        { "@type": "Person", "name": "Éric Moulines" },
+        { "@type": "Person", "name": "Thomas Lauvaux" },
+        { "@type": "Person", "name": "Jérémie Sublime" }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "O&GProfile: An Automated Method for Attribution of Satellite Methane Emission Detections to Oil and Gas Sites and Operators",
+      "datePublished": "2023",
+      "isPartOf": "International Conference on Machine Learning and Data Mining (MLDM 2023)",
+      "author": [
+        { "@id": "{{ site.BaseURL }}#jade-eva-guisiano", "name": "Jade E. Guisiano" },
+        { "@type": "Person", "name": "Thomas Lauvaux" },
+        { "@type": "Person", "name": "Éric Moulines" },
+        { "@type": "Person", "name": "Jérémie Sublime" }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Artificial Intelligence for Methane Mitigation: Through an Automated Determination of Oil and Gas Methane Emissions Profiles",
+      "datePublished": "2023",
+      "isPartOf": "NeurIPS 2023 Workshop on Tackling Climate Change with Machine Learning",
+      "url": "https://www.climatechange.ai/papers/neurips2023/7",
+      "author": [
+        { "@id": "{{ site.BaseURL }}#jade-eva-guisiano", "name": "Jade Eva Guisiano" },
+        { "@type": "Person", "name": "Éric Moulines" },
+        { "@type": "Person", "name": "Thomas Lauvaux" },
+        { "@type": "Person", "name": "Jérémie Sublime" }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "SDG-Meter: A Deep Learning-Based Tool for Automatic Text Classification of the Sustainable Development Goals",
+      "datePublished": "2022",
+      "isPartOf": "Asian Conference on Intelligent Information and Database Systems (ACIIDS 2022)",
+      "sameAs": "https://doi.org/10.1007/978-3-031-21743-2_21",
+      "author": [
+        { "@id": "{{ site.BaseURL }}#jade-eva-guisiano", "name": "Jade Eva Guisiano" },
+        { "@type": "Person", "name": "Raja Chiky" },
+        { "@type": "Person", "name": "Jonathas De Mello" }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Multilayered Ensemble Learning for Short-Term Forecasting in Agro-Climatology",
+      "datePublished": "2020",
+      "isPartOf": "International Conference on Computer and Technology Applications (ICCTA 2020)",
+      "sameAs": "https://doi.org/10.1145/3397125.3397130",
+      "author": [
+        { "@id": "{{ site.BaseURL }}#jade-eva-guisiano", "name": "Jade Guisiano" },
+        { "@type": "Person", "name": "Raja Chiky" },
+        { "@type": "Person", "name": "Julien Orensanz" },
+        { "@type": "Person", "name": "Shohreh Ahvar" }
+      ]
+    },
+    {
+      "@type": "Thesis",
+      "name": "Dynamic Methane Inventory for Oil and Gas Industry based on Artificial Intelligence",
+      "inSupportOf": "PhD in Mathematics and Computer Science",
+      "datePublished": "2024",
+      "sourceOrganization": { "@type": "CollegeOrUniversity", "name": "Sorbonne University" },
+      "url": "https://theses.fr/2024SORUS206",
+      "author": { "@id": "{{ site.BaseURL }}#jade-eva-guisiano", "name": "Jade Eva Guisiano" }
+    }
+  ]
 }
 </script>
 {{- end }}

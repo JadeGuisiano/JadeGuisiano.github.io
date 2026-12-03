@@ -2,7 +2,7 @@
 title: Jade Eva Guisiano
 summary: Jade Eva Guisiano, PhD, is a postdoctoral researcher at Tsinghua University and an IPCC AR7 Working Group I Chapter Scientist, developing AI systems for methane evidence and governance, climate scenario assessment and Earth observation.
 seo:
-  title: Jade Eva Guisiano | AI for Climate Science and Policy
+  title: Jade Eva Guisiano | Postdoctoral Researcher, Tsinghua University
 type: landing
 sections:
   - block: markdown
